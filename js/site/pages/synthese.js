@@ -2,14 +2,14 @@
   "use strict";
 
   var site = window.site;                /* les outils partagés (voir fonctions.js) */
-  var d = window.donnees;                /* tout mon contenu (dossier js/data) */
+  var d = window.donnees.synthese;                /* tout mon contenu (dossier js/data) */
   var proteger = site.proteger;
   var lien_sur = site.lien_sur;
   var a_completer = site.a_completer;
 
   /* ----- Tableau de synthèse : aperçu image cliquable + boutons PDF ----- */
   site.pages.synthese = function () {
-    var s = d.synthese;
+    var s = d;
     var lien = proteger(lien_sur(s.pdf));
     return "<h1>Tableau de synthèse</h1><p class=\"introduction\">" + proteger(s.texte) + '</p><div class="doc_carte">' +
       (s.apercu
