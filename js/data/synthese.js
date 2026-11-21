@@ -5,5 +5,5 @@ window.donnees.synthese = {
   sous_titre: "BTS SIO option SISR · document PDF",
   texte: "Le document officiel de l'épreuve : toutes mes réalisations professionnelles et les compétences qu'elles mobilisent.",
   apercu: "tableau-de-synthese",
-  pdf: "doc-img/documentations/tableau-de-synthese-e6.pdf"
+  pdf: "doc-img/documentations/tableau-de-synthese-e5.pdf"
 };
