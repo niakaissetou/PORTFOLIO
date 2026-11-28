@@ -20,7 +20,7 @@
     ["corbeille", "Corbeille", "icone_corbeille"]
   ];
 
-  /* ---------- 4. NAVIGATION (le "routeur") ----------
+  /* 4. NAVIGATION (le "routeur")
      L'adresse après le # décide de la page : #parcours, #realisations, #projet-m2l... */
   var zone_accueil = trouver("zone_accueil");
   var zone_pages = trouver("zone_pages");

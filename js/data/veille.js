@@ -25,8 +25,8 @@ window.donnees.veille = {
     "ransomware ESXi OR VMware",
   ],
 
-  /* 2. mes veilles, la plus récente en premier.
-     Pour ajouter une veille : je copie tout le bloc { numero ... synthese: {...} } et je le colle au-dessus.
+  /* 2. mes veilles, de la plus ancienne à la plus récente.
+     Pour ajouter une veille : je copie tout le bloc { numero ... synthese: {...} } et je le colle en dessous de la dernière.
      date : "AAAA-MM-JJ". Chaque veille a ses articles (un court résumé chacun) et UNE synthèse à la fin. */
   veilles: [
     { numero: 1,
@@ -73,29 +73,41 @@ window.donnees.veille = {
     { numero: 2,
       date: "2026-11-21",
       fiches: [
-        { exemple: true,
-          date_collecte: "2026-11-03", date_article: "2026-11-01",
-          source: "Nom du site", fiabilite: "Presse spécialisée",
-          titre: "Titre de l'article", url: "",
-          resume: "Résumé en 3 à 4 lignes, avec mes mots : de quoi parle l'article, quelle campagne ou quelle solution est décrite.", },
-        { exemple: true,
-          date_collecte: "2026-10-30", date_article: "2026-10-28",
-          source: "Nom du site", fiabilite: "Éditeur de sécurité",
-          titre: "Titre de l'article", url: "",
-          resume: "Résumé en 3 à 4 lignes, avec mes mots.", },
         { exemple: false,
-          date_collecte: "", date_article: "", source: "", fiabilite: "", titre: "", url: "",
-          resume: "", }
+          date_collecte: "2026-11-27", date_article: "2026-08-10",
+          source: "FBI, CISA, NSA et autres agences (avis AA26-222A, publié sur ic3.gov)", fiabilite: "Source officielle (agences gouvernementales américaines et sud-coréenne)",
+          titre: "#StopRansomware: Gunra Ransomware",
+          url: "https://www.ic3.gov/CSA/2026/260810.pdf",
+          resume: "Avis sur Gunra, un ransomware vendu en location (RaaS = ransomware-as-a-service), qui vole les données puis les chiffre (double extorsion). Il entre surtout par des failles connues de pare-feu et de VPN exposés sur Internet. Les attaquants suppriment les copies instantanées Windows et, chez une victime, ont supprimé les sauvegardes du centre de données principal et du centre de secours. Les agences recommandent de corriger les failles des équipements exposés, de faire des sauvegardes hors ligne, immuables, dans un lieu séparé et testées, de segmenter le réseau, d'activer le MFA partout et de limiter les droits des comptes administrateur.", },
+        { exemple: false,
+          date_collecte: "2026-11-27", date_article: "2026-11-08",
+          source: "Gridinsoft (d'après le rapport de l'équipe GERT de Kaspersky, publié sur Securelist le 6 novembre 2026)", fiabilite: "Blog d'un éditeur de sécurité qui reprend un rapport d'un autre éditeur, à croiser avec le rapport d'origine",
+          titre: "How Ransomware Reached ESXi and Proxmox With Stolen Root Credentials",
+          url: "https://blog.gridinsoft.com/esxi-proxmox-ransomware-root-access/",
+          resume: "Deux attaques sur des hyperviseurs ont réussi sans faille logicielle. Sur VMware ESXi (groupe BlackNevas), le mot de passe root du système de supervision (PRTG) était le même sur plusieurs serveurs, et l'attaquant, connecté en root, a pu désactiver la protection de l'hyperviseur qui bloquait son programme. Sur Proxmox (groupe The Gentlemen, août 2026), les identifiants root étaient notés en clair sur le poste d'un administrateur. L'article conseille un compte dédié pour la supervision, de chercher où les mots de passe root sont réutilisés ou stockés, et d'envoyer les journaux hors des serveurs.", },
+        { exemple: false,
+          date_collecte: "2026-11-27", date_article: "2026-11-18",
+          source: "IT for Business", fiabilite: "Presse spécialisée informatique, à croiser avec le dossier législatif de l'Assemblée nationale",
+          titre: "NIS 2 : l'Assemblée adopte le projet de loi Résilience",
+          url: "https://www.itforbusiness.fr/loi-resilience-nis-2-assemblee-adopte-110073",
+          resume: "Le 17 novembre 2026, l'Assemblée nationale a adopté la loi Résilience qui transpose NIS 2 (464 voix pour, 64 contre). Plus de 18 000 organisations seraient concernées, avec des obligations de gestion des risques et d'alerte à l'ANSSI en cas d'incident. Le texte n'est pas encore définitif : il faut un accord avec le Sénat, puis des décrets.", },
+        { exemple: false,
+          date_collecte: "2026-11-27", date_article: "2026-11-19",
+          source: "BleepingComputer", fiabilite: "Presse spécialisée reconnue",
+          titre: "NVIDIA investigating Gentlemen ransomware breach claims",
+          url: "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
+          resume: "Le groupe The Gentlemen affirme avoir piraté NVIDIA, avec un compte à rebours jusqu'au 28 novembre, mais sans aucune preuve. NVIDIA n'a trouvé aucun signe que ses systèmes soient touchés et enquête sur un incident chez un partenaire.", }
       ],
-      /* synthèse de cette veille :
-         appris     : ce que j'ai appris pendant cette veille
-         reflexion  : ma réflexion et ce que je retiens
-         surveiller : une liste de ce que je surveillerai ensuite */
       synthese: {
-        exemple: true,
-        appris: "Ce que j'ai découvert pendant cette veille : une campagne, une technique, un outil ou un chiffre qui m'a marquée.",
-        reflexion: "Ce que j'en pense et le point essentiel que je retiens pour répondre à ma problématique.",
-        surveiller: ["Un point précis à suivre dans les prochains jours", "Une solution ou une source à vérifier"]
+        exemple: false,
+        appris: "Les attaquants entrent surtout par les équipements exposés (VPN, pare-feu) et les mots de passe, et ils s'attaquent aux sauvegardes. Sur deux hyperviseurs (ESXi et Proxmox), un mot de passe root réutilisé ou noté en clair a suffi. La loi Résilience (NIS 2) a été adoptée par l'Assemblée mais n'est pas encore définitive. Enfin, une revendication d'un groupe ne prouve pas une attaque.",
+        reflexion: "Pour protéger ses données, un technicien doit mettre à jour les VPN et pare-feu, utiliser des mots de passe uniques et ne jamais les noter en clair. Pour les récupérer, il faut des sauvegardes hors ligne ou immuables, testées régulièrement, car les attaquants cherchent à les supprimer. Je retiens que les failles ne sont pas toujours techniques : un mot de passe réutilisé a suffi.",
+        surveiller: [
+          "Les attaques sur les VPN, pare-feu et accès à distance",
+          "La sécurisation des hyperviseurs (ESXi, Proxmox)",
+          "Les sauvegardes immuables, hors ligne et testées",
+          "La loi Résilience (NIS 2) : vote définitif et décrets"
+        ]
       }
     }
   ],

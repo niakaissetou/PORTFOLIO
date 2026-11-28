@@ -3,7 +3,7 @@
 
   var site = window.site;
 
-  /* ---------- DÉMARRAGE ---------- */
+  /* DÉMARRAGE */
   site.afficher();
   site.maj_bouton_haut();
 })();

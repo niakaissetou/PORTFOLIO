@@ -4,7 +4,7 @@
   var site = window.site;                /* les outils partagés (voir fonctions.js) */
   var trouver = site.trouver;
 
-  /* ---------- BOUTON ACCESSIBILITÉ ---------- */
+  /*BOUTON ACCESSIBILITÉ*/
   var acces_bouton = trouver("acces_bouton");
   var acces_panneau = trouver("acces_panneau");
   var racine = document.documentElement;      /* la balise <html> */

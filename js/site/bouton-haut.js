@@ -4,7 +4,7 @@
   var site = window.site;                /* les outils partagés (voir fonctions.js) */
   var trouver = site.trouver;
 
-  /* ---------- BOUTON "REMONTER EN HAUT" ---------- */
+  /* BOUTON "REMONTER EN HAUT"*/
   var racine = document.documentElement;      /* la balise <html> */
   var bouton_haut = trouver("bouton_haut");
 

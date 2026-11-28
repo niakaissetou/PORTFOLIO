@@ -43,7 +43,7 @@
     html += '<h2 class="titre_section">Mes veilles</h2><p class="introduction">De la plus ancienne à la plus récente. Chaque veille a ses articles avec un résumé et une synthèse de cette dernière.</p>';
     v.veilles.forEach(function (veille, i) {
       var syn = veille.synthese;
-      html += '<details class="veille_fiche"' + (i === 0 ? " open" : "") + "><summary>Veille n°" + proteger(veille.numero) + " · " +
+      html += '<details class="veille_fiche"><summary>Veille n°' + proteger(veille.numero) + " · " +
         (veille.date ? formater_date(veille.date) : a_completer("Date à compléter")) +
         ' <span class="puce">' + compter(veille.fiches.length, "article") + "</span></summary><div class=\"veille_corps\">" +
         "<h3>Mes articles lus</h3><div class=\"journal\">";
