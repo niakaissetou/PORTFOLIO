@@ -5,7 +5,7 @@
   var d = window.donnees;                /* tout mon contenu (dossier js/data) */
   var proteger = site.proteger;
 
-  /* ----- Parcours : formations puis stages ----- */
+  /*  Parcours : formations puis stages  */
   site.pages.parcours = function () {
     function groupe(type, titre) {
       var etapes = d.parcours.filter(function (e) { return e.type === type; });

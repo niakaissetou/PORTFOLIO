@@ -7,7 +7,7 @@
   var lien_sur = site.lien_sur;
   var a_completer = site.a_completer;
 
-  /* ----- Tableau de synthèse : aperçu image cliquable + boutons PDF ----- */
+  /*  Tableau de synthèse : aperçu image cliquable + boutons PDF  */
   site.pages.synthese = function () {
     var s = d;
     var lien = proteger(lien_sur(s.pdf));

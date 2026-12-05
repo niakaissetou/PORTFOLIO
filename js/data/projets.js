@@ -3,6 +3,55 @@ window.donnees = window.donnees || {};
 
 window.donnees.projets = [
   {
+    id: "CTF_2026",
+    titre: "Capture The Flag 30 Novembre 2026",
+    resume: "Participation en équipe (6 personnes) à un Capture The Flag de cybersécurité réunissant 35 étudiants de 3 lycées. Nous avons travaillé sur 6 challenges couvrant les services réseau, les mots de passe, l'analyse de vulnérabilités, les applications web et les réseaux Wifi.",
+    contexte: "Le CTF s'est déroulé le 30 novembre 2026 de 9h15 à 16h30, dans le cadre du bloc 3 Cybersécurité SISR du BTS SIO. Les machines cibles étaient hébergées sur Proxmox et accessibles via la borne Wifi fournie. Toutes les actions étaient réalisées dans un cadre pédagogique et autorisé (Ethical Hacking). Avec mon coéquipier, nous étions en charge du challenge 6 (Wifi). Le challenge 1 à été fait par toute l'équipe.",
+    besoin: "Comprendre comment certaines mauvaises configurations ou protocoles non sécurisés peuvent être exploités, afin de savoir identifier ces risques et proposer des mesures de protection adaptées sur un système d'information.",
+    objectifs: [
+      "Relever un maximum de challenges en cybersécurité",
+      "Se répartir les missions seul ou en binôme.",
+      "Utiliser les outils d'audit de sécurité disponibles sous Kali Linux",
+      "Identifier les failles rencontrées et les bonnes pratiques permettant de s'en protéger",
+      "Présenter son travail à la fin de chaque challenge."
+    ],
+    environnement: [
+      "Kali Linux (machine virtuelle et machine physique pour le Wifi)",
+      "Serveurs cibles hébergés sur Proxmox",
+      "Borne Wifi pour accéder au réseau des cibles"
+    ],
+    etapes: [
+      "Challenge 1 : Services de messagerie et connexion à distance - scan réseau, puis recherche d'un accès à un compte de messagerie et à un compte utilisateur distant.",
+      "Challenge 2 : Mots de passe et fichiers protégés - scan réseau, recherche d'un accès à un compte utilisateur, puis récupération et analyse d'un fichier protégé.",
+      "Challenge 3 : Mots de passe de fichiers et de comptes - scan réseau, récupération de fichiers sur plusieurs comptes et analyse de leur protection.",
+      "Challenge 4 : Analyse de vulnérabilités avec Nessus et Metasploit - scan de vulnérabilités d'une machine avec Nessus, puis étude des failles remontées (service distant, partage de fichiers, interface d'administration).",
+      "Challenge 5 : Sécurité d'une application web - audit d'un site web vulnérable et étude de plusieurs familles de failles web.",
+      "Challenge 6 : Sécurité d'un réseau Wifi (challenge pris en charge avec mon collègue) - analyse du trafic d'un réseau sans fil pour tenter de capturer les informations nécessaires au déchiffrement de la clé."
+    ],
+    difficultes: [
+      "Le temps limité, qui a obligé à prioriser certains challenges",
+      "La prise en main de certains outils d'audit pas encore maîtrisés",
+      "Sur le challenge 6, une information attendue n'apparaissait pas lors de l'analyse, ce qui a bloqué la suite de la démarche",
+      "La coordination en équipe sur une journée complète"
+    ],
+    competences: [
+      "Scanner un réseau et identifier les services exposés",
+      "Analyser un rapport de vulnérabilités et prioriser les risques",
+      "Comprendre les faiblesses des protocoles et configurations non sécurisées",
+      "Travailler en autonomie en binôme sur une mission définie",
+      "Rédiger une documentation technique à partir d'un travail en équipe",
+      "Proposer des mesures de sécurisation adaptées aux failles rencontrées"
+    ],
+    resultats: [
+      "5 challenges sur 6 menés à terme par l'équipe",
+      "Challenge 6 (Wifi) non abouti : avec mon coéquipier, nous n'avons pas pu terminer l'analyse par manque de temps et à cause d'une information qui n'apparaissait pas lors de la capture/analyse du trafic",
+      "Une meilleure compréhension des risques liés aux protocoles non chiffrés, aux mots de passe faibles et aux mauvaises configurations"
+    ],
+    documentation: "doc-img/documentations/ctf.pdf",
+    preuves: [""],
+    outils: ["Kali Linux", "Nmap", "Hydra", "John the Ripper", "Nessus", "Metasploit", "Aircrack-ng"]
+  },
+  {
     id: "tp_vlan_dhcp",
     titre: "TP VLAN, DHCP et routeur",
     resume: "Séparer les services INFO et VENTE avec des VLAN, et faire attribuer à chacun ses propres adresses IP par un seul serveur DHCP.",

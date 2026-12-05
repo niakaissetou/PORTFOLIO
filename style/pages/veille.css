@@ -3,7 +3,7 @@
 .avis_boite { border: 2px solid var(--bleu); background: var(--bleu_clair); border-radius: 12px; padding: 1rem 1.1rem; display: grid; gap: .5rem; }
 .avis_boite h2, .avis_boite p { margin: 0; }
 .journal { display: grid; gap: 1rem; }
-.entree { border: var(--epaisseur) solid var(--trait); border-radius: 12px; padding: 1.1rem; display: grid; gap: .7rem; }
+.entree { border: var(--epaisseur) solid var(--trait); border-radius: 12px; padding: 1.1rem; display: grid; gap: .7rem; background-color: var(--bleu_pastel); }
 .entree .meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; font-size: .9rem; color: var(--texte_doux); }
 .entree p { margin: 0; }
 .mon_avis { background: var(--surface_2); border: var(--epaisseur) solid var(--trait); border-radius: 10px; padding: .7rem .9rem; display: grid; gap: .3rem; }

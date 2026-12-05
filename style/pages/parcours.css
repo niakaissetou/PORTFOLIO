@@ -1,4 +1,4 @@
-/* ===== style/pages/parcours.css : la page Parcours (chronologie). ===== */
+/*  style/pages/parcours.css : la page Parcours (chronologie).  */
 
 /* Parcours : chronologie */
 ol.chronologie { list-style: none; margin: 0; padding: 0 0 0 1.4rem; border-left: 3px solid var(--bleu); display: grid; gap: 1.2rem; }

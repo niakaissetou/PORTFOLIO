@@ -1,8 +1,8 @@
-/* ===== style/variables.css : mes couleurs, mes polices et les options d'accessibilité. ===== */
+/* style/variables.css : mes couleurs, mes polices et les options d'accessibilité. */
 
-/* ===== STYLE DU PORTFOLIO : bureau clair, dossiers bleus qui flottent. Palette bleu + orange (deutéranomalie) : jamais de rouge/vert, jamais la couleur seule. ===== */
+/* STYLE DU PORTFOLIO : bureau clair, dossiers bleus qui flottent. Palette bleu + orange (deutéranomalie) : jamais de rouge/vert, jamais la couleur seule.*/
 
-/* ===== 1. VARIABLES : mes couleurs et mes polices, définies une seule fois ===== */
+/* 1. VARIABLES : mes couleurs et mes polices, définies une seule fois */
 :root {
   --fond: #EEF2F7;             /* fond de la page */
   --barre: #DFE6EF;          /* fond de la barre du haut */

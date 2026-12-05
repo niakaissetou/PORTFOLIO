@@ -1,6 +1,6 @@
-/* ===== style/base.css : les bases : reset, texte, liens, focus clavier. ===== */
+/* style/base.css : les bases : reset, texte, liens, focus clavier. */
 
-/* ===== 2. BASES ===== */
+/* 2. BASES*/
 * { box-sizing: border-box; }   /* la largeur d'un élément inclut son padding et sa bordure */
 
 /* IMPORTANT : un élément avec l'attribut hidden doit rester caché,

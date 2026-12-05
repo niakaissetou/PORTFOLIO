@@ -1,6 +1,6 @@
-/* ===== style/accueil.css : l'accueil : titre, dossiers qui flottent, barre du bas, logos. ===== */
+/* style/accueil.css : l'accueil : titre, dossiers qui flottent, barre du bas, logos. */
 
-/* ===== 4. ACCUEIL : le conteneur est en relative, les éléments dedans en absolute ===== */
+/* 4. ACCUEIL : le conteneur est en relative, les éléments dedans en absolute */
 .accueil {
   position: relative;
   height: calc(100dvh - 44px);   /* tout l'écran moins la barre du haut */
@@ -8,7 +8,7 @@
   overflow: hidden;
 }
 
-/* --- Le grand titre, centré --- */
+/* Le grand titre, centré */
 .bloc_titre {
   position: absolute;
   left: 50%;
@@ -66,7 +66,7 @@
   outline: 2px solid var(--bleu);
 }
 
-/* --- Les dossiers --- */
+/* Les dossiers*/
 .dossier {
   position: absolute;
   left: var(--x);               /* la position vient du style="--x:..." écrit dans le HTML */
@@ -125,7 +125,7 @@
   50%      { transform: translateY(-16px); }
 }
 
-/* --- La barre du bas : CV + contacts --- */
+/* La barre du bas : CV + contacts */
 .barre_bas {
   position: absolute;
   left: 50%;

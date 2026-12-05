@@ -1,4 +1,4 @@
-/* ===== style/pages/synthese.css : la page Tableau de synthèse. ===== */
+/*style/pages/synthese.css : la page Tableau de synthèse.*/
 
 /* Tableau de synthèse : carte PDF */
 .doc_carte { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.25rem; border: var(--epaisseur) solid var(--trait); border-radius: 14px; padding: 1.1rem; }

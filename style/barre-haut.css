@@ -1,6 +1,6 @@
-/* ===== style/barre-haut.css : la barre du haut et le panneau Accessibilité. ===== */
+/* style/barre-haut.css : la barre du haut et le panneau Accessibilité. */
 
-/* ===== 3. BARRE DU HAUT ===== */
+/* 3. BARRE DU HAUT*/
 .menu_haut {
   position: sticky;           /* reste collée en haut quand on fait défiler */
   top: 0;

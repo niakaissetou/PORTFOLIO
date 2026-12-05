@@ -1,6 +1,6 @@
-/* ===== style/responsive.css : petits écrans (moins de 760px) : tout s'empile en une colonne. ===== */
+/*style/responsive.css : petits écrans (moins de 760px) : tout s'empile en une colonne. */
 
-/* ===== 7. PETITS ÉCRANS (moins de 760px) : tout s'empile en une colonne ===== */
+/*7. PETITS ÉCRANS (moins de 760px) : tout s'empile en une colonne */
 @media (max-width: 760px) {
   /* L'accueil n'est plus un bureau avec des éléments qui flottent partout :
      tout s'empile dans une colonne, dans l'ordre : titre, dossiers, barre du bas. */

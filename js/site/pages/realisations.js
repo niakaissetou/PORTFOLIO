@@ -9,10 +9,10 @@
   var compter = site.compter;
   var projets_avec = site.projets_avec;
 
-  /* ----- Réalisations : la liste des cartes ----- */
+  /*  Réalisations : la liste des cartes */
   site.pages.realisations = function () {
     var liste = etat.outil_choisi ? projets_avec(etat.outil_choisi) : d.projets;
-    var html = '<h1>Réalisations</h1><p class="introduction">Mes projets. Je clique sur une carte pour voir le détail et la documentation.</p>';
+    var html = '<h1>Réalisations</h1><p class="introduction">Mes projets. Cliquer sur une carte pour voir le détail et la documentation.</p>';
 
     /* bandeau quand un outil a été choisi dans Compétences */
     if (etat.outil_choisi) {

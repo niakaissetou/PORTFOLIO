@@ -1,8 +1,8 @@
-/* ===== style/couleurs.css : mes couleurs, mes polices et les options d'accessibilité. ===== */
+/* style/couleurs.css : mes couleurs, mes polices et les options d'accessibilité. */
 
-/* ===== STYLE DU PORTFOLIO : bureau clair, dossiers bleus qui flottent. Palette bleu + orange (deutéranomalie) : jamais de rouge/vert, jamais la couleur seule. ===== */
+/*STYLE DU PORTFOLIO : bureau clair, dossiers bleus qui flottent. Palette bleu + orange (deutéranomalie) : jamais de rouge/vert, jamais la couleur seule.*/
 
-/* ===== 1. VARIABLES : mes couleurs et mes polices, définies une seule fois ===== */
+/*1. VARIABLES : mes couleurs et mes polices, définies une seule fois*/
 :root {
   --fond: #EEF2F7;             /* fond de la page */
   --barre: #DFE6EF;          /* fond de la barre du haut */
@@ -15,6 +15,7 @@
   --texte_sur_bleu: #FFFFFF;   /* texte posé sur le bleu */
   --orange: #B34700;           /* orange foncé : focus, alertes, difficultés */
   --bleu_clair: #CFE5FA;             /* bleu très clair pour surligner */
+  --bleu_pastel: #f5faff;             /* bleu pastel pour fond d'éléments */
   --orange_clair: #FFF0E3;    /* fond orange très clair */
 
   --dossier_fond: #3A97D6;

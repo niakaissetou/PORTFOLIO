@@ -7,7 +7,7 @@
   var lien_sur = site.lien_sur;
   var a_completer = site.a_completer;
 
-  /* ----- Corbeille (la blague) ----- */
+  /* Corbeille */
   site.pages.corbeille = function () {
     var c = d.corbeille;
     var html = "<h1>Corbeille</h1><p class=\"introduction\">" + (c.intro ? proteger(c.intro) : a_completer("Contenu à définir")) + "</p>";

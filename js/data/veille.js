@@ -4,15 +4,15 @@ window.donnees.veille = {
   question: "Comment une entreprise peut-elle protéger ses données contre les ransomwares et les récupérer après une attaque ?",
 
   /* 0. rappel : qu'est-ce qu'une veille technologique ? */
-  definition: "Une veille technologique consiste à surveiller de façon régulière et organisée les nouveautés d'un domaine (menaces, outils, normes, solutions), à trier l'information, à la résumer avec ses propres mots et à en tirer des conclusions utiles. Ce n'est pas un mémoire qui explique un sujet de façon complète : c'est une démarche suivie dans le temps, avec des sources fiables, des dates et un avis personnel.",
+  definition: "Une veille technologique, c'est surveiller régulièrement les nouveautés techniques d'un domaine (menaces, outils, normes), résumer l'information avec ses propres mots et en tirer un avis personnel. Ce n'est pas un dossier complet sur un sujet, mais un suivi dans le temps, avec des sources datées et fiables.",
 
   /* 1. mon dispositif de veille*/
   mots_cles: ["ransomware", "rançongiciel", "double extorsion", "sauvegarde immuable", "ANSSI", "CERT-FR"],
   frequence: "1 fois toutes les 2 semaines",
-  debut: "novembre 2026",                        /* ex : "septembre 2026" */
+  debut: "novembre 2026",
   outils: [
     { nom: "Inoreader (CERT-FR, LeMagIT, Infosecurity,...)", usage: "est un flux RSS (fichier publié par un site qui rassemble ses dernières actualités, avec leurs titres, résumés et liens, pour les suivre dans un lecteur RSS sans visiter chaque site)" },
-    { nom: "Google Alerts", usage: "Alertes par e-mail en français et en anglais (service gratuit qui envoie par e-mail des notifications lorsqu’un mot-clé ou une expression que l'on a choisis apparaît sur le Web)." },
+    { nom: "Google Alerts", usage: "Alertes par e-mail en français et en anglais (service gratuit qui envoie par e-mail des notifications lorsqu'un mot-clé ou une expression que l'on a choisis apparaît sur le Web)." },
     { nom : "Youtube", usage: "Des vidéos sur les rançongiciels (le monde, cnn, Micode,...)."}
   ],
   alertes: [
@@ -25,9 +25,7 @@ window.donnees.veille = {
     "ransomware ESXi OR VMware",
   ],
 
-  /* 2. mes veilles, de la plus ancienne à la plus récente.
-     Pour ajouter une veille : je copie tout le bloc { numero ... synthese: {...} } et je le colle en dessous de la dernière.
-     date : "AAAA-MM-JJ". Chaque veille a ses articles (un court résumé chacun) et UNE synthèse à la fin. */
+  /* 2. mes veilles, de la plus ancienne à la plus récente. */
   veilles: [
     { numero: 1,
       date: "2026-11-07",
@@ -109,10 +107,53 @@ window.donnees.veille = {
           "La loi Résilience (NIS 2) : vote définitif et décrets"
         ]
       }
+    },
+    { numero: 3,
+      date: "2026-12-05",
+      fiches: [
+        { exemple: false,
+          date_collecte: "2026-12-05", date_article: "2026-12-03",
+          source: "Yahoo Finance (communiqué NAKIVO)",
+          fiabilite: "Presse financière, informations techniques vérifiées sur la page produit",
+          titre: "NAKIVO v11.3 ajoute la détection de ransomware sur les sauvegardes",
+          url: "https://finance.yahoo.com/technology/articles/nakivo-v11-3-introduces-platform-135400855.html",
+          resume: "NAKIVO est un éditeur de logiciels de sauvegarde et de protection contre les ransomwares, utilisé par des entreprises pour sauvegarder leurs serveurs et machines virtuelles. Sa nouvelle version 11.3 ajoute la détection de ransomware sur les sauvegardes déjà réalisées : chaque sauvegarde est analysée par un antivirus pour vérifier qu'elle n'est pas infectée, et l'outil peut remonter dans l'historique jusqu'à trouver la dernière sauvegarde saine. La fonctionnalité de sauvegarde immuable (déjà existante) est aussi étendue à deux nouvelles plateformes, HPE Morpheus et IBM AIX, avec en plus un isolement physique (air-gap) et un chiffrement.", },
+        { exemple: false,
+          date_collecte: "2026-12-05", date_article: "2026-09-16",
+          source: "Picus Security (blog éditeur de sécurité)",
+          fiabilite: "Blog technique d'un éditeur de sécurité, analyse basée sur du reverse engineering du malware",
+          titre: "Comment fonctionne le ransomware Payload : chiffrement ChaCha20 + Curve25519",
+          url: "https://www.picussecurity.com/resource/blog/how-payload-ransomware-works-and-how-to-test-your-defenses",
+          resume: "Payload est un ransomware (apparu en février 2026) qui chiffre les fichiers Windows et Linux/ESXi en générant une clé Curve25519 unique pour chaque fichier, puis en chiffrant son contenu avec l'algorithme ChaCha20. Cette méthode rend la récupération des données impossible sans la clé privée de l'attaquant, car chaque fichier a sa propre clé éphémère qui n'est jamais écrite sur le disque. Le malware pratique aussi la double extorsion (vol puis chiffrement des données) et désactive les journaux Windows pour gêner l'enquête après coup.", },
+        { exemple: false,
+          date_collecte: "2026-12-05", date_article: "2026-05-28",
+          source: "Microsoft Security Blog (Microsoft Threat Intelligence)",
+          fiabilite: "Source officielle d'un éditeur majeur, analyse technique directe du malware",
+          titre: "The Gentlemen : un ransomware en Go qui se propage seul sur le réseau",
+          url: "https://microsoft.com/en-us/security/blog/2026/05/28/the-gentlemen-ransomware-dissecting-a-self-propagating-go-encryptor",
+          resume: "Microsoft Threat Intelligence (qui suit le groupe sous le nom Storm-2697) a analysé le ransomware The Gentlemen, écrit en langage Go. The Gentlemen désigne à la fois le groupe de pirates qui loue ce ransomware à d'autres attaquants et le programme malveillant lui-même. En plus de chiffrer les fichiers avec des clés Curve25519 et XChaCha20 propres à chaque fichier, ce malware tente automatiquement de se propager vers chaque machine qu'il peut atteindre sur le réseau, avec jusqu'à 21 techniques différentes (PsExec, WMI, tâches planifiées...). Une seule machine infectée peut donc suffire à propager l'infection bien au-delà du poste initial, surtout si le réseau n'est pas segmenté.", },
+        { exemple: false,
+          date_collecte: "2026-12-05", date_article: "2026-03-19",
+          source: "ANSSI (cyber.gouv.fr)",
+          fiabilite: "Source officielle (agence nationale de cybersécurité)",
+          titre: "L'ANSSI consulte sur les architectures de référence de sa doctrine de supervision de sécurité",
+          url: "https://cyber.gouv.fr/actualites/lanssi-lance-un-appel-a-commentaires-supervision-de-securite/",
+          resume: "L'ANSSI a lancé une consultation publique sur les architectures techniques de référence pour sa future doctrine de supervision de sécurité (la façon de surveiller un système d'information pour détecter les incidents : journalisation, détection, traitement des alertes). Cette consultation s'adresse aux entreprises qui utilisent ces outils de supervision comme à celles qui les fabriquent, afin de construire un référentiel commun.", }
+      ],
+      synthese: {
+        exemple: false,
+        appris: "Les ransomwares récents (Payload, The Gentlemen) utilisent des techniques de chiffrement modernes très robustes (Curve25519, ChaCha20/XChaCha20, clé unique par fichier), rendant toute récupération impossible sans payer. The Gentlemen ajoute une capacité de propagation automatique sur le réseau, ce qui démultiplie l'impact d'une seule machine infectée selon l'architecture du réseau visé. Côté défense, les éditeurs de sauvegarde (NAKIVO) intègrent désormais une détection de ransomware directement sur les sauvegardes, et l'ANSSI travaille à normaliser les architectures de supervision de sécurité en France.",
+        reflexion: "The Gentlemen tente de se propager automatiquement vers toutes les machines qu'il peut atteindre sur le réseau : une seule machine infectée peut donc suffire à propager l'infection bien au-delà du poste initial, surtout si le réseau n'est pas segmenté, ce qui rend ce type de ransomware plus difficile à contenir qu'une attaque limitée à un poste.\nAvec Payload, chaque fichier a sa propre clé de chiffrement pour empêcher un déchiffrement facile : retrouver une clé ne débloquerait qu'un seul fichier, ce qui rend la récupération quasiment impossible sans payer.\nCette propagation automatique peut aussi atteindre le serveur de sauvegarde avant même le chiffrement. Une sauvegarde prise à ce moment-là peut donc déjà contenir le ransomware, d'où l'intérêt de la vérifier avant toute restauration, comme le propose désormais NAKIVO.\nPar rapport à mes deux premières veilles, centrées sur les conséquences des attaques (chiffres, secteurs touchés, coûts), celle-ci apporte un angle plus technique : comprendre comment un ransomware chiffre et se propage permet de mieux justifier certaines protections, comme les sauvegardes immuables, leur vérification avant restauration, ou la segmentation du réseau.",
+        surveiller: [
+          "Les nouvelles techniques de chiffrement utilisées par les ransomwares (Curve25519, ChaCha20)",
+          "Les ransomwares à propagation automatique sur le réseau (comme The Gentlemen)",
+          "Les nouvelles fonctionnalités des outils de sauvegarde contre les ransomwares",
+          "La publication de la doctrine de supervision de sécurité de l'ANSSI"
+        ]
+      }
     }
   ],
 
-  /* 3. ma conclusion de toutes les veilles : je réponds à ma question avec mes mots.
-     Pour faire plusieurs paragraphes, j'écris \n entre deux paragraphes. */
+  /* 3. ma conclusion de toutes les veilles : je réponds à ma question avec mes mots. */
   conclusion: ""
 };

@@ -7,7 +7,7 @@
   var compter = site.compter;
   var projets_avec = site.projets_avec;
 
-  /* ----- Compétences ----- */
+  /*  Compétences  */
   site.pages.competences = function () {
     var html = '<h1>Compétences</h1><p class="introduction">Les langages, systèmes et outils que j\'utilise en formation et en stage. Un clic sur un outil ouvre un exemple de(s) réalisation(s) où je l\'ai utilisé.</p><div class="familles">';
     d.outils.forEach(function (famille) {

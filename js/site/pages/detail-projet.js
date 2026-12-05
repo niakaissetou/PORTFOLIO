@@ -51,13 +51,13 @@
     if (liste(projet.preuves)) {
       html += section("Preuves", '<div class="preuves">' + projet.preuves.map(function (chemin) {
         return '<a href="' + proteger(lien_sur(chemin)) + '" target="_blank" rel="noopener"><img src="' + proteger(lien_sur(chemin)) +
-          '" alt="Capture d\'écran du projet : ' + proteger(projet.titre) + '" loading="lazy"></a>';
+          '" alt="Aucune image disponible : ' + proteger(projet.titre) + '" loading="lazy"></a>';
       }).join("") + "</div>");
     }
 
     /* documentation : seulement s'il y en a une */
     if (projet.documentation) {
-      html += section("Documentation", '<div class="liste_docs"><div class="ligne_doc"><span class="nom_doc">Documentation technique (PDF)</span>' +
+      html += section("Documentation", '<div class="liste_docs"><div class="ligne_doc"><span class="nom_doc">Document</span>' +
         '<span class="boutons_doc"><a class="bouton" href="' + proteger(lien_sur(projet.documentation)) + '" target="_blank" rel="noopener">Ouvrir</a>' +
         '<a class="bouton secondaire" href="' + proteger(lien_sur(projet.documentation)) + '" download>Télécharger</a></span></div></div>');
     }

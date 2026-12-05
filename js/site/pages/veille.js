@@ -10,7 +10,7 @@
   var formater_date = site.formater_date;
   var liste_html = site.liste_html;
 
-  /* ----- Veille : définition, dispositif, veilles (fiches + synthèse), conclusion ----- */
+  /*  Veille : définition, dispositif, veilles (fiches + synthèse), conclusion  */
   site.pages.veille = function () {
     var v = d.veille;
     /* texte ou "À compléter" si vide */

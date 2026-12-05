@@ -1,6 +1,6 @@
-/* ===== style/composants.css : les éléments réutilisés partout : étiquettes, boutons, cartes, lignes clé/valeur, tableaux, logos. ===== */
+/* style/composants.css : les éléments réutilisés partout : étiquettes, boutons, cartes, lignes clé/valeur, tableaux, logos.  */
 
-/* ===== 6. ÉLÉMENTS RÉUTILISÉS DANS LES PAGES ===== */
+/* 6. ÉLÉMENTS RÉUTILISÉS DANS LES PAGES */
 /* Étiquette "À compléter" : bordure orange en pointillés + texte, pas seulement la couleur */
 .a_completer {
   display: inline-block;

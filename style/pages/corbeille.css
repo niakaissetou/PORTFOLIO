@@ -1,4 +1,4 @@
-/* ===== style/pages/corbeille.css : la page Corbeille et le message « rien à afficher ». ===== */
+/*  style/pages/corbeille.css : la page Corbeille et le message « rien à afficher ». */
 
 /* Corbeille : faux fichiers dépliables */
 .fichiers { display: grid; gap: .6rem; }

@@ -8,7 +8,7 @@
   var lien_sur = site.lien_sur;
   var a_completer = site.a_completer;
 
-  /* ----- Contact ----- */
+  /*  Contact */
   site.pages.contact = function () {
     function ligne_lien(nom, url) {
       return '<div class="ligne"><span class="cle">' + nom + '</span><span class="valeur">' +
